@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #75fb4d;
+    --color-secundary: #ea33d6;
+    --color-bg: #000000;
+    --color-text: #ffffff;
+
+    --font-tektur: "Tektur", sans-serif;
+
+    --font-sm: 0.75rem;
+    --font-base: 1rem;
+    --font-l: 1.25rem;
+    --text-xl: 1.563rem;
+    --text-2xl: 1.953rem;
+    --text-3xl: 2.441rem;
+}
+
+@font-face {
+    font-family: "Tektur";
+    src: url("assets/fonts/Tektur-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Tektur";
+    src: url("assets/fonts/Tektur-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Tektur";
+    src: url("assets/fonts/Tektur-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-display: swap;
+}
