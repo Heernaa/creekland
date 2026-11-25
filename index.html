@@ -1,18 +1,31 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <link rel="stylesheet" href="src/style.css" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>riverland_manual</title>
-    </head>
-    <body>
-        <div class="w-screen h-screen bg-bg">
-            <nav class="flex items-center w-screen h-18 px-4 bg-bg">
-                <h1 class="text-text font-tektur font-bold md:text-3xl sm:text-2xl text-xl">
-                    Hello World
-                </h1>
-            </nav>
-        </div>
-    </body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="src/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>riverland_manual</title>
+  </head>
+  <body>
+    <video
+      loop
+      muted
+      autoplay
+      src="src/assets/vid/hero.mp4"
+      class="fixed inset-0 h-dvh w-full object-cover -z-10 brightness-50"
+    ></video>
+
+    <div class="w-screen h-screen">
+      <nav
+        class="flex items-center w-screen h-fit py-1 px-2 sm:px-3 backdrop-grayscale"
+      >
+        <h1
+          class="hover:text-primary text-text font-tektur font-bold md:text-2xl sm:text-xl text-lg"
+        >
+          Hello World
+        </h1>
+      </nav>
+      <main></main>
+    </div>
+  </body>
 </html>
