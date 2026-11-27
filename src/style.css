@@ -45,3 +45,13 @@
   font-weight: 400;
   font-display: swap;
 }
+
+/**/
+
+@layer base {
+
+h1 {
+    @apply text-text font-tektur font-bold md:text-2xl sm:text-xl text-lg uppercase;
+  }
+
+}
