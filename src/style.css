@@ -52,6 +52,22 @@
 
 h1 {
     @apply text-text font-tektur font-bold md:text-2xl sm:text-xl text-lg uppercase;
+}
+
+}
+
+@layer components {
+
+  .link-footer {
+
+    @apply font-tektur font-normal text-text text-base md:text-lg hover:text-primary uppercase hover:border-b-primary border-b-2 border-transparent;
+
+  }
+
+  .rrss-footer {
+
+    @apply border-b-2 fill-white hover:fill-secundary;
+
   }
 
 }
