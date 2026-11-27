@@ -19,6 +19,8 @@
   --spacing: 0.5rem;
 }
 
+/**/
+
 @font-face {
   font-family: "Tektur";
   src: url("assets/fonts/Tektur-Regular.ttf") format("truetype");
