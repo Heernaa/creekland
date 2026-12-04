@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Artistas Riverland</title>
   </head>
-  <body class="w-screen min-h-screen bg-bg flex flex-col">
+  <body class="min-h-screen bg-bg flex flex-col">
     <nav
-      class="flex items-center justify-between w-screen h-fit py-1 px-2 sm:px-3 backdrop-grayscale backdrop-blur-lg backdrop-brightness-50 relative top-0"
+      class="flex items-center justify-between w-full h-fit py-1 px-2 sm:px-3 backdrop-grayscale backdrop-blur-lg backdrop-brightness-50 relative top-0 border-b-2 border-white"
     >
       <h1 class="hover:text-secundary">RIVERLAND</h1>
       <svg
@@ -22,73 +22,100 @@
         <path d="M0 0v1.92h48V0zm0 14.4v1.92h48V14.4zm0 14.4v1.92h48V28.8z" />
       </svg>
     </nav>
-    <main class="h-60 bg-secundary">
-      <h3>Hola</h3>
+    <main class="h-60 flex flex-col flex-1 content-center items-center">
+      <h2 class="text-text text-xl font-tektur font-bold uppercase">
+        Artistas
+      </h2>
+      <section class="bg-primary flex-1">
+        <h2>artistas</h2>
+      </section>
     </main>
-    <section class="bg-primary h-60">
-      <p>
-        Hola
-      </p>
-    </section>
+
     <footer
       class="flex flex-col gap-2 py-4 justify-between items-center content-center h-fit w-full relative bottom-0 backdrop-grayscale backdrop-blur-lg backdrop-brightness-50"
     >
       <div class="flex flex-row justify-center align-middle gap-4">
-        <a href="./src/html/artistas.html" class="link-footer">artistas</a>
+        <a href="./artistas.html" class="link-footer">artistas</a>
         <a class="link-footer">escenarios</a>
         <a class="link-footer">entradas</a>
       </div>
       <div class="flex flex-row justify-center align-middle gap-4">
-        <svg
-          width="32"
-          height="32"
-          viewBox="0 0 32 32"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-          class="rrss-footer"
-        >
-          <path
-            fill-rule="evenodd"
-            clip-rule="evenodd"
-            d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
-          />
-          <path
-            fill-rule="evenodd"
-            clip-rule="evenodd"
-            d="M16 9A7 7 0 1 1 16 23A7 7 0 1 1 16 9ZM16 10.28A5.72 5.72 0 1 1 16 21.72A5.72 5.72 0 1 1 16 10.28Z"
-          />
-          <path d="M22.5 6.94H25.06V9.5H22.5V6.94Z" />
-        </svg>
-        <svg
-          width="32"
-          height="32"
-          viewBox="0 0 32 32"
-          xmlns="http://www.w3.org/2000/svg"
-          class="rrss-footer"
-        >
-          <path
-            fill-rule="evenodd"
-            clip-rule="evenodd"
-            d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
-          />
-          <path d="M9.5 8H13.3L22.5 24H18.7L9.5 8Z" />
-          <path d="M20.9 8H22.5L11.1 24H9.5L20.9 8Z" />
-        </svg>
-        <svg
-          width="32"
-          height="32"
-          viewBox="0 0 32 32"
-          xmlns="http://www.w3.org/2000/svg"
-          class="rrss-footer"
-        >
-          <path
-            fill-rule="evenodd"
-            clip-rule="evenodd"
-            d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
-          />
-          <path d="M14.72 24.5V7.5H20.5V10.06H17.28V24.5H14.72Z" />
-          <path d="M11.5 13H20.5V15.56H11.5V13Z" />
-        </svg>
+        <a href="https://www.instagram.com/riverland.fest/?hl=es" target="_blank"
+          ><svg
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            class="rrss-footer"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
+            />
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M16 9A7 7 0 1 1 16 23A7 7 0 1 1 16 9ZM16 10.28A5.72 5.72 0 1 1 16 21.72A5.72 5.72 0 1 1 16 10.28Z"
+            />
+            <path d="M22.5 6.94H25.06V9.5H22.5V6.94Z" /></svg
+        ></a>
+
+        <a href="https://x.com/RVLNDFEST" target="_blank"
+          ><svg
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            xmlns="http://www.w3.org/2000/svg"
+            class="rrss-footer"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
+            />
+            <path d="M9.5 8H13.3L22.5 24H18.7L9.5 8Z" />
+            <path d="M20.9 8H22.5L11.1 24H9.5L20.9 8Z" /></svg
+        ></a>
+
+        <a href="https://www.tiktok.com/@riverland.fest" target="_blank"
+          ><svg
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            xmlns="http://www.w3.org/2000/svg"
+            class="rrss-footer"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
+            />
+            <path
+              d="M13.78 14.94A4.78 4.78 0 1 0 18.56 19.72V12.9A7 7 0 0 0 23 14.5V11.94A4.44 4.44 0 0 1 18.56 7.5H16V19.72A2.22 2.22 0 1 1 13.78 17.5Z"
+            /></svg
+        ></a>
+
+        <a href="https://www.youtube.com/@riverlandfest" target="_blank"
+          ><svg
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            xmlns="http://www.w3.org/2000/svg"
+            class="rrss-footer"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
+            />
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M16 9.6C19.5 9.6 21.9 9.7 23 10A2.3 2.3 0 0 1 24.6 11.6C24.9 12.8 25 14.4 25 16S24.9 19.2 24.6 20.4A2.3 2.3 0 0 1 23 22C21.9 22.3 19.5 22.4 16 22.4S10.1 22.3 9 22A2.3 2.3 0 0 1 7.4 20.4C7.1 19.2 7 17.6 7 16S7.1 12.8 7.4 11.6A2.3 2.3 0 0 1 9 10C10.1 9.7 12.5 9.6 16 9.6ZM14.2 13.3V18.7L18.9 16Z"
+            /></svg
+        ></a>
       </div>
     </footer>
   </body>
