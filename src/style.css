@@ -64,6 +64,12 @@ h1 {
 
   }
 
+  .link-menu {
+
+    @apply flex items-center justify-center w-48 max-w-4/5 py-2.5 bg-black border-3 border-white font-tektur font-semibold text-lg text-text cursor-pointer transition duration-300 ease-in-out hover:border-secundary hover:text-secundary active:border-primary active:text-primary;
+
+  }
+
   .rrss-footer {
 
     @apply fill-white hover:fill-secundary;
