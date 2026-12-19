@@ -5,6 +5,7 @@
   --color-secundary: #ea33d6;
   --color-bg: #000000;
   --color-text: #ffffff;
+  --color-focus: #F38BA8;
 
   --font-tektur: "Tektur", sans-serif;
   --font-jetbrains: "Jetbrains", sans-serif;
@@ -51,6 +52,11 @@
 @layer base {
   h1 {
     @apply text-text font-tektur font-bold md:text-2xl sm:text-xl text-lg uppercase;
+  }
+
+  button:focus-visible,
+  a:focus-visible {
+    @apply outline-2 outline-focus outline-offset-4;
   }
 }
 
