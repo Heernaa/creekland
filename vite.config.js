@@ -11,6 +11,7 @@ export default defineConfig({
         "src/html/artistas.html",
         "src/html/escenarios.html",
         "src/html/entradas.html",
+        "src/html/compra-entrada.html",
       ],
     },
   },
