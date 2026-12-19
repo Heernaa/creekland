@@ -164,7 +164,7 @@
       </h2>
       <form
         action="comprar"
-        class="border-primary border w-80 max-w-full h-auto xl:h-84 flex flex-col items-center content-center text-text font-tektur gap-2 justify-center"
+        class="border-primary border w-80 max-w-full h-auto xl:min-h-84 flex flex-col items-center content-center text-text font-tektur gap-2 justify-center pb-2"
       >
         <span class="w-full border-b border-white text-center">
           <h3
@@ -181,6 +181,7 @@
             id="nameInput"
             placeholder="Escribe tu nombre..."
             class="p-1 text-center outline-2 outline-primary bg-gray-800 focus-visible:outline-secundary"
+            required
           />
           <label for="surnameInput" class="text-lg text-primary"
             >Apellidos</label
@@ -191,6 +192,7 @@
             id="surnameInput"
             placeholder="Escribe tus apellidos..."
             class="p-1 text-center outline-2 outline-primary bg-gray-800 focus-visible:outline-secundary"
+            required
           />
           <label for="emailInput" class="text-lg text-primary">Email</label>
           <input
@@ -199,6 +201,7 @@
             id="emailInput"
             placeholder="Introduce tu email..."
             class="p-1 text-center outline-2 outline-primary bg-gray-800 focus-visible:outline-secundary"
+            required
           />
           <label for="birthInput" class="text-lg text-primary"
             >Fecha de nacimiento</label
@@ -208,7 +211,10 @@
             name="birthInput"
             id="birthInput"
             class="p-1 w-fit outline-2 outline-primary bg-gray-800 focus-within:outline-secundary focus-visible:outline-secundary"
+            max="2010-01-01"
+            required
           />
+          <input type="submit" class="h-6 md:h-8 w-24 font-tektur text-black text-base md:text-lg bg-primary border-3 border-secundary hover:bg-secundary hover:text-white hover:border-primary active:border-white active:brightness-75 content-center mt-2" value="Comprar">
         </span>
       </form>
     </main>
