@@ -6,7 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>RIVERLAND</title>
   </head>
-  <body class="has-[#menu:popover-open]:overflow-hidden w-screen min-h-screen flex flex-col">
+  <body
+    class="has-[#menu:popover-open]:overflow-hidden w-screen min-h-screen flex flex-col"
+  >
     <video
       loop
       muted
@@ -16,13 +18,15 @@
     ></video>
 
     <header
-      class="flex items-center justify-between w-screen h-fit py-1 px-2 sm:px-3 backdrop-grayscale backdrop-blur-lg backdrop-brightness-50 relative top-0"
+      class="flex items-center justify-between w-screen h-fit py-1 px-2 sm:px-3 backdrop-hue-rotate-90 relative top-0"
     >
-      <h1 class="hover:text-secundary">RIVERLAND</h1>
+      <h1 class="hover:text-secundary active:text-primary">RIVERLAND</h1>
       <button
         type="button"
         popovertarget="menu"
-        aria-label="Abrir menú" class="cursor-pointer">
+        aria-label="Abrir menú"
+        class="cursor-pointer"
+      >
         <svg
           aria-hidden="true"
           xmlns="http://www.w3.org/2000/svg"
@@ -72,9 +76,11 @@
       <nav class="flex-1 flex flex-col items-center justify-center gap-5">
         <a href="./src/html/artistas.html" class="link-menu">Line Up</a>
         <a href="./src/html/escenarios.html" class="link-menu">Escenarios</a>
-        <a class="link-menu">Entradas</a>
+        <a href="./src/html/entradas.html" class="link-menu">Entradas</a>
         <div class="flex flex-row justify-center align-middle gap-4">
-          <a href="https://www.instagram.com/riverland.fest/?hl=es" target="_blank"
+          <a
+            href="https://www.instagram.com/riverland.fest/?hl=es"
+            target="_blank"
             ><svg
               width="32"
               height="32"
@@ -155,15 +161,17 @@
     </aside>
     <main class="flex-1"></main>
     <footer
-      class="flex flex-col gap-2 py-4 justify-between items-center content-center h-fit w-full relative bottom-0 backdrop-grayscale backdrop-blur-lg backdrop-brightness-50"
+      class="flex flex-col gap-2 py-4 justify-between items-center content-center h-fit w-full relative bottom-0 backdrop-hue-rotate-60"
     >
       <div class="flex flex-row justify-center align-middle gap-4">
         <a href="./src/html/artistas.html" class="link-footer">artistas</a>
         <a href="./src/html/escenarios.html" class="link-footer">escenarios</a>
-        <a class="link-footer">entradas</a>
+        <a href="./src/html/entradas.html" class="link-footer">entradas</a>
       </div>
       <div class="flex flex-row justify-center align-middle gap-4">
-        <a href="https://www.instagram.com/riverland.fest/?hl=es" target="_blank"
+        <a
+          href="https://www.instagram.com/riverland.fest/?hl=es"
+          target="_blank"
           ><svg
             width="32"
             height="32"

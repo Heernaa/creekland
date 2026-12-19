@@ -3,4 +3,15 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   plugins: [tailwindcss()],
+  build: {
+    rolldownOptions: {
+      // Cada página HTML nueva debe añadirse aquí para que entre en el build
+      input: [
+        "index.html",
+        "src/html/artistas.html",
+        "src/html/escenarios.html",
+        "src/html/entradas.html",
+      ],
+    },
+  },
 });

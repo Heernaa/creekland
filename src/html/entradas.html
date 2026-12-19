@@ -1,0 +1,367 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="../style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Entradas Riverland</title>
+  </head>
+  <body
+    class="has-[#menu:popover-open]:overflow-hidden min-h-screen bg-bg flex flex-col"
+  >
+    <header
+      class="flex items-center justify-between w-full h-fit py-1 px-2 sm:px-3 backdrop-grayscale backdrop-blur-lg backdrop-brightness-50 relative top-0 border-b-2 border-white"
+    >
+      <a href="../../index.html"
+        ><h1 class="hover:text-secundary active:text-primary">RIVERLAND</h1>
+      </a>
+
+      <button
+        type="button"
+        popovertarget="menu"
+        aria-label="Abrir menú"
+        class="cursor-pointer"
+      >
+        <svg
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          width="48"
+          height="30.72"
+          fill="none"
+          viewBox="0 0 48 30.72"
+          class="fill-white hover:fill-secundary transition duration-300 ease-in-out scale-60 hover:scale-72 sm:hover:scale-90 sm:scale-75 md:scale-100 md:hover:scale-120"
+        >
+          <path d="M0 0v1.92h48V0zm0 14.4v1.92h48V14.4zm0 14.4v1.92h48V28.8z" />
+        </svg>
+      </button>
+    </header>
+    <aside
+      id="menu"
+      popover
+      class="hidden open:flex flex-col fixed inset-0 m-0 p-0 border-0 w-full h-dvh bg-black text-text"
+    >
+      <div
+        class="flex items-center justify-between w-full h-fit py-1 px-2 sm:px-3"
+      >
+        <a href="../../index.html"
+          ><h1 class="hover:text-secundary active:text-primary">RIVERLAND</h1>
+        </a>
+        <button
+          type="button"
+          popovertarget="menu"
+          popovertargetaction="hide"
+          aria-label="Cerrar menú"
+          class="cursor-pointer"
+        >
+          <svg
+            aria-hidden="true"
+            xmlns="http://www.w3.org/2000/svg"
+            width="48"
+            height="48"
+            fill="none"
+            viewBox="0 0 48 48"
+            class="fill-white hover:fill-secundary transition duration-300 ease-in-out scale-60 hover:scale-72 sm:hover:scale-90 sm:scale-75 md:scale-100 md:hover:scale-120"
+          >
+            <path
+              d="M7.71 6.35 41.65 40.29 40.29 41.65 6.35 7.71zM41.65 7.71 7.71 41.65 6.35 40.29 40.29 6.35z"
+            />
+          </svg>
+        </button>
+      </div>
+      <nav class="flex-1 flex flex-col items-center justify-center gap-5">
+        <a href="./artistas.html" class="link-menu">Line Up</a>
+        <a href="./escenarios.html" class="link-menu">Escenarios</a>
+        <a href="./entradas.html" class="link-menu">Entradas</a>
+        <div class="flex flex-row justify-center align-middle gap-4">
+          <a
+            href="https://www.instagram.com/riverland.fest/?hl=es"
+            target="_blank"
+            ><svg
+              width="32"
+              height="32"
+              viewBox="0 0 32 32"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              class="rrss-footer"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
+              />
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M16 9A7 7 0 1 1 16 23A7 7 0 1 1 16 9ZM16 10.28A5.72 5.72 0 1 1 16 21.72A5.72 5.72 0 1 1 16 10.28Z"
+              />
+              <path d="M22.5 6.94H25.06V9.5H22.5V6.94Z" /></svg
+          ></a>
+
+          <a href="https://x.com/RVLNDFEST" target="_blank"
+            ><svg
+              width="32"
+              height="32"
+              viewBox="0 0 32 32"
+              xmlns="http://www.w3.org/2000/svg"
+              class="rrss-footer"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
+              />
+              <path d="M9.5 8H13.3L22.5 24H18.7L9.5 8Z" />
+              <path d="M20.9 8H22.5L11.1 24H9.5L20.9 8Z" /></svg
+          ></a>
+
+          <a href="https://www.tiktok.com/@riverland.fest" target="_blank"
+            ><svg
+              width="32"
+              height="32"
+              viewBox="0 0 32 32"
+              xmlns="http://www.w3.org/2000/svg"
+              class="rrss-footer"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
+              />
+              <path
+                d="M13.78 14.94A4.78 4.78 0 1 0 18.56 19.72V12.9A7 7 0 0 0 23 14.5V11.94A4.44 4.44 0 0 1 18.56 7.5H16V19.72A2.22 2.22 0 1 1 13.78 17.5Z"
+              /></svg
+          ></a>
+
+          <a href="https://www.youtube.com/@riverlandfest" target="_blank"
+            ><svg
+              width="32"
+              height="32"
+              viewBox="0 0 32 32"
+              xmlns="http://www.w3.org/2000/svg"
+              class="rrss-footer"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
+              />
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M16 9.6C19.5 9.6 21.9 9.7 23 10A2.3 2.3 0 0 1 24.6 11.6C24.9 12.8 25 14.4 25 16S24.9 19.2 24.6 20.4A2.3 2.3 0 0 1 23 22C21.9 22.3 19.5 22.4 16 22.4S10.1 22.3 9 22A2.3 2.3 0 0 1 7.4 20.4C7.1 19.2 7 17.6 7 16S7.1 12.8 7.4 11.6A2.3 2.3 0 0 1 9 10C10.1 9.7 12.5 9.6 16 9.6ZM14.2 13.3V18.7L18.9 16Z"
+              /></svg
+          ></a>
+        </div>
+      </nav>
+    </aside>
+    <main
+      class="h-60 flex flex-col flex-1 content-center items-center gap-4 pt-2 pb-5"
+    >
+      <h2
+        class="text-text text-xl font-tektur font-bold uppercase border-b-2 border-white"
+      >
+        Entradas
+      </h2>
+      <section class="flex flex-row gap-4">
+        <article
+          class="border-primary border w-80 h-84 flex flex-col items-center content-center"
+        >
+          <span class="w-full border-b border-white text-center">
+            <h3 class="text-xl text-secundary my-3 font-tektur font-bold">
+              Abono 3 días
+            </h3>
+          </span>
+          <span
+            class="flex flex-col gap-1.5 justify-center items-center pb-2 pt-1 text-center px-4"
+          >
+            <h4 class="text-xl text-primary font-tektur font-bold">
+              16-18 Julio 2027
+            </h4>
+            <div class="flex flex-row gap-2">
+              <span
+                class="w-15 h-17 bg-primary rounded-lg flex flex-col items-center justify-center font-tektur font-bold"
+              >
+                <p class="uppercase">vie</p>
+                <h4 class="text-xl">16</h4>
+                <p class="uppercase">jul</p>
+              </span>
+              <span
+                class="w-15 h-17 bg-primary rounded-lg flex flex-col items-center justify-center font-tektur font-bold"
+              >
+                <p class="uppercase">sab</p>
+                <h4 class="text-xl">17</h4>
+                <p class="uppercase">jul</p>
+              </span>
+              <span
+                class="w-15 h-17 bg-primary rounded-lg flex flex-col items-center justify-center font-tektur font-bold"
+              >
+                <p class="uppercase">dom</p>
+                <h4 class="text-xl">18</h4>
+                <p class="uppercase">jul</p>
+              </span>
+            </div>
+            <p class="font-jetbrains text-base text-text">
+              Acceso al recinto del festival los tres días: viernes 16, sábado
+              17 y domingo 18 de julio de 2027. Menores de 16 años deberán
+              acceder acompañados de su madre, padre o tutor legal en todo
+              momento. Los menores de 16 y 17 años deberán entregar, junto con
+              su abono, una fotocopia del DNI de uno de sus padres o tutores y
+              una autorización firmada para el canjeo por la pulsera.
+            </p>
+            <h4 class="text-xl text-primary font-tektur font-bold">100$</h4>
+            <button
+              type="button"
+              class="h-8 w-24 font-tektur text-black text-lg bg-primary border-3 border-secundary hover:bg-secundary hover:text-white hover:border-primary active:border-white active:brightness-75"
+            >
+              Comprar
+            </button>
+          </span>
+        </article>
+        <article
+          class="border-primary border w-80 h-84 flex flex-col items-center content-center"
+        >
+          <span class="w-full border-b border-white text-center">
+            <h3 class="text-xl text-secundary my-3 font-tektur font-bold">
+              Abono 3 días
+            </h3>
+          </span>
+          <span
+            class="flex flex-col gap-1.5 justify-center items-center pb-2 pt-1 text-center px-4"
+          >
+            <h4 class="text-xl text-primary font-tektur font-bold">
+              16-18 Julio 2027
+            </h4>
+            <div class="flex flex-row gap-2">
+              <span
+                class="w-15 h-17 bg-primary rounded-lg flex flex-col items-center justify-center font-tektur font-bold"
+              >
+                <p class="uppercase">vie</p>
+                <h4 class="text-xl">16</h4>
+                <p class="uppercase">jul</p>
+              </span>
+              <span
+                class="w-15 h-17 bg-primary rounded-lg flex flex-col items-center justify-center font-tektur font-bold"
+              >
+                <p class="uppercase">sab</p>
+                <h4 class="text-xl">17</h4>
+                <p class="uppercase">jul</p>
+              </span>
+              <span
+                class="w-15 h-17 bg-primary rounded-lg flex flex-col items-center justify-center font-tektur font-bold"
+              >
+                <p class="uppercase">dom</p>
+                <h4 class="text-xl">18</h4>
+                <p class="uppercase">jul</p>
+              </span>
+            </div>
+            <p class="font-jetbrains text-base text-text">
+              Acceso al recinto del festival los tres días: viernes 16, sábado
+              17 y domingo 18 de julio de 2027. Menores de 16 años deberán
+              acceder acompañados de su madre, padre o tutor legal en todo
+              momento. Los menores de 16 y 17 años deberán entregar, junto con
+              su abono, una fotocopia del DNI de uno de sus padres o tutores y
+              una autorización firmada para el canjeo por la pulsera.
+            </p>
+            <h4 class="text-xl text-primary font-tektur font-bold">100$</h4>
+            <button
+              type="button"
+              class="h-8 w-24 font-tektur text-black text-lg bg-primary border-3 border-secundary hover:bg-secundary hover:text-white hover:border-primary active:border-white active:brightness-75"
+            >
+              Comprar
+            </button>
+          </span>
+        </article>
+      </section>
+    </main>
+
+    <footer
+      class="flex flex-col gap-2 py-4 justify-between items-center content-center h-fit w-full relative bottom-0 backdrop-grayscale backdrop-blur-lg backdrop-brightness-50 border-t-2 border-white"
+    >
+      <div class="flex flex-row justify-center align-middle gap-4">
+        <a href="./artistas.html" class="link-footer">artistas</a>
+        <a href="./escenarios.html" class="link-footer">escenarios</a>
+        <a href="#" class="link-footer">entradas</a>
+      </div>
+      <div class="flex flex-row justify-center align-middle gap-4">
+        <a
+          href="https://www.instagram.com/riverland.fest/?hl=es"
+          target="_blank"
+          ><svg
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            class="rrss-footer"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
+            />
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M16 9A7 7 0 1 1 16 23A7 7 0 1 1 16 9ZM16 10.28A5.72 5.72 0 1 1 16 21.72A5.72 5.72 0 1 1 16 10.28Z"
+            />
+            <path d="M22.5 6.94H25.06V9.5H22.5V6.94Z" /></svg
+        ></a>
+
+        <a href="https://x.com/RVLNDFEST" target="_blank"
+          ><svg
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            xmlns="http://www.w3.org/2000/svg"
+            class="rrss-footer"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
+            />
+            <path d="M9.5 8H13.3L22.5 24H18.7L9.5 8Z" />
+            <path d="M20.9 8H22.5L11.1 24H9.5L20.9 8Z" /></svg
+        ></a>
+
+        <a href="https://www.tiktok.com/@riverland.fest" target="_blank"
+          ><svg
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            xmlns="http://www.w3.org/2000/svg"
+            class="rrss-footer"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
+            />
+            <path
+              d="M13.78 14.94A4.78 4.78 0 1 0 18.56 19.72V12.9A7 7 0 0 0 23 14.5V11.94A4.44 4.44 0 0 1 18.56 7.5H16V19.72A2.22 2.22 0 1 1 13.78 17.5Z"
+            /></svg
+        ></a>
+
+        <a href="https://www.youtube.com/@riverlandfest" target="_blank"
+          ><svg
+            width="32"
+            height="32"
+            viewBox="0 0 32 32"
+            xmlns="http://www.w3.org/2000/svg"
+            class="rrss-footer"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M0 0H32V32H0V0ZM1.28 1.28V30.72H30.72V1.28H1.28Z"
+            />
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M16 9.6C19.5 9.6 21.9 9.7 23 10A2.3 2.3 0 0 1 24.6 11.6C24.9 12.8 25 14.4 25 16S24.9 19.2 24.6 20.4A2.3 2.3 0 0 1 23 22C21.9 22.3 19.5 22.4 16 22.4S10.1 22.3 9 22A2.3 2.3 0 0 1 7.4 20.4C7.1 19.2 7 17.6 7 16S7.1 12.8 7.4 11.6A2.3 2.3 0 0 1 9 10C10.1 9.7 12.5 9.6 16 9.6ZM14.2 13.3V18.7L18.9 16Z"
+            /></svg
+        ></a>
+      </div>
+    </footer>
+  </body>
+</html>
