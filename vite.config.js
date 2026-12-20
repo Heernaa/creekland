@@ -2,6 +2,7 @@ import { defineConfig } from "vite";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
+  // Rutas relativas para que funcione en GitHub Pages (subcarpeta /riverland_manual/)
   base: "./",
   plugins: [tailwindcss()],
   build: {
